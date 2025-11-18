@@ -36,3 +36,4 @@ tmp/
 
 # Testing
 coverage/
+node_modules/
