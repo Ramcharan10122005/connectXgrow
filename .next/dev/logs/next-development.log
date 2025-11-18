@@ -1,0 +1,35 @@
+[00:00:02.143] Server  LOG     
+[00:00:02.144] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:02.146] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:02.148] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:02.148] Server  LOG     
+[00:00:02.149] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:02.149] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:02.150] Server  LOG     
+[00:00:02.493] Server  LOG      ✓ Ready in 1575ms
+[00:00:11.540] Server  LOG      ○ Compiling / ...
+[00:00:16.017] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:16.017] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:16.017] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763496581249}
+[00:07:12.502] Server  LOG      ✓ Compiled in 724ms
+[00:07:41.920] Server  LOG      ✓ Compiled in 798ms
+[00:08:02.589] Server  LOG      ✓ Compiled in 245ms
+[00:08:25.556] Server  LOG      ✓ Compiled in 177ms
+[00:08:49.632] Server  LOG      ✓ Compiled in 187ms
+[00:09:43.058] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:43.058] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:43.058] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763497148291}
+[00:13:27.698] Server  LOG      ✓ Compiled in 275ms
+[00:13:39.111] Server  LOG      ✓ Compiled in 228ms
+[00:16:36.709] Server  LOG      ✓ Compiled in 259ms
+[00:16:41.817] Server  LOG      ✓ Compiled in 272ms
+[00:16:48.090] Server  LOG      ✓ Compiled in 178ms
+[00:17:55.786] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:55.786] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:55.786] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#rewards color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#rewards","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763497641018}
+[00:19:11.928] Server  LOG      ✓ Compiled in 770ms
+[00:20:49.421] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:49.421] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:20:49.421] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#rewards color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#rewards","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763497814642}
